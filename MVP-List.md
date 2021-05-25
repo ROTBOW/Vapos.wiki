@@ -1,0 +1,27 @@
+# MVP List
+Vapos, a Steam clone, is an online video game store that allows users to buy/house/play video games.
+
+### 1. Hosting on Heroku (06/01/2021)
+
+### 2. New account creation, login, and guest/demo login (06/02/2021, 2 days)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (buying games & viewing game library)
+
+### 3. Games (06/04/2021, 2 days)
+* Both logged out & logged in users can see games for sale
+* Only logged in users can buy games
+* Users can view a list of games
+
+### 4. Game Library (06/07/2021, 2 days)
+* Logged in users have a Game Library
+* Will show a logged-in user's owned games
+* Each game will have a show page that shows more info on it.
+
+### 5. Profile (06/9/2021, 1 day)
+* Users have a profile page that shows some information about them (Such as the amount of owned games, time logged in certain games)
+
+### 6. Search Users (06/10/2021, 1 day)
+* Users can search for other users through text to see that user's profile
+
+### 7. Production README (04/11/2018, 0.5 days)
