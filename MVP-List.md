@@ -10,8 +10,10 @@ Vapos, a Steam clone, is an online video game store that allows users to buy/hou
 
 ### 3. Games (06/04/2021, 2 days)
 * Both logged out & logged in users can see games for sale
+* Logged in users will be able to add games to their wishlist
+* Will have a carousel that will contain the showcased games
 * Only logged in users can buy games
-* Users can view a list of games
+* Games have a route to their info page
 
 ### 4. Game Library (06/07/2021, 2 days)
 * Logged in users have a Game Library
@@ -25,3 +27,12 @@ Vapos, a Steam clone, is an online video game store that allows users to buy/hou
 * Users can search for other users through text to see that user's profile
 
 ### 7. Production README (04/11/2018, 0.5 days)
+
+### 8. Search Games (Bonus)
+* Users can filter games by name with a search bar.
+* Users can filter games by genre with a drop-down menu.
+
+### 9. Reviews (Bonus)
+* Requires user login.
+* Users can create reviews for games that are owned (in the library).
+* Users can edit reviews.
