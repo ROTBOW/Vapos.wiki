@@ -2,3 +2,4 @@
 
 * [MVP List](https://github.com/ROTBOW/Vapos/wiki/MVP-List)
 * [Schema](https://github.com/ROTBOW/Vapos/wiki/Database-Schema)
+* [Sample State](https://github.com/ROTBOW/Vapos/wiki/sample-state)
