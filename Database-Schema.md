@@ -25,10 +25,11 @@
 * Index on title, unique: true
 
 ## `users_games`
-| Column Name | data type | Details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, indexed     |
-| game_id     | integer   | not null, indexed     |
+| Column Name | data type | Details                 |
+|-------------|-----------|-------------------------|
+| id          | integer   | not null, primary key   |
+| user_id     | integer   | not null, indexed       |
+| game_id     | integer   | not null, indexed       |
+| owned       | boolean   | not null, default: false|
 * Index on [user_id, game_id]
 * This is a joins table
