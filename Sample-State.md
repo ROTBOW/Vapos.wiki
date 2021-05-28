@@ -1,4 +1,5 @@
 # Sample State
+
 ```javascript
 {
     entities: {
@@ -52,6 +53,16 @@
           owned: false
         }
       },
+      cartItems: {
+            1: {
+              id: 1,
+              gameId: 5
+            },
+            2: {
+              id: 2,
+              gameId: 11
+            }
+          },
     },
     ui: {
       loading: true/false
