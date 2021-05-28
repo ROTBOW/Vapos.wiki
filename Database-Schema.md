@@ -4,14 +4,12 @@
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `cart_id`         | integer   | not null                  |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-* `cart_id` is a foreign key, points to `cart_items` table
 * Index on `username`, unique: true
 * Index on `email`, unique: true
 * Index on `session_token`, unique: true
@@ -43,5 +41,7 @@
 | Column Name | data type |        Details        |
 |:-----------:|:---------:|:---------------------:|
 | `id`        | integer   | not null, primary key |
+| `user_id`   | interger  | not null              |
 | `game_id`   | integer   | not null              |
 * `game_id` is a foreign key, points to `games` table
+* `user_id` is a foreign key, points to `user` table
