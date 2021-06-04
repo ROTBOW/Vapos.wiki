@@ -20,7 +20,7 @@
 | `id`          | integer   | not null, primary key     |
 | `title`       | string    | not null, indexed, unique |
 | `description` | text      | not null                  |
-| `cost`        | integer   | not null                  |
+| `cost`        | decimal   | not null                  |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 * Index on `title`, unique: true
